@@ -1,0 +1,30 @@
+.profileContainer {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+  border: 5px red dotted;
+}
+
+.profileCard {
+  border: 1px, black solid;
+  width: 300px;
+  padding: 30px;
+  margin: 30px;
+  background: orange;
+  box-shadow: 4px 6px greenyellow;
+}
+
+.profileCard:hover{
+  background-color: grey;
+  box-shadow: 8px 12px red;
+  }
+
+h1 {
+  color: blue;
+}
+
+.Title {
+  text-align: center;
+}
